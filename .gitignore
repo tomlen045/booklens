@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+baseline*.json
+demo_outputs/
+booklens-article.html
+make_shots_booklens.py
+make_cover_booklens.py
+publish_gitee.py
+publish-github.sh
+scan_sensitive.py
+*.log
